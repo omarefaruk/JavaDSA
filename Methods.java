@@ -18,6 +18,8 @@ public class Methods {
     //add	            Method name, in camelCase
     //(int a, int b)	Parameters: type first, then name
 
-    public static void greet(String name) { System.out.println("Salaam, " + name); }
+    public static void greet(String name) { 
+        System.out.println("Salaam, " + name);
+    }
     
 }
